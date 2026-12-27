@@ -14,7 +14,7 @@ export const categories: Category[] = [
   { value: 'success', label: 'Успех' },
   { value: 'courage', label: 'Смелость' },
   { value: 'happiness', label: 'Счастье' },
-  { value: 'art', label: 'Сскусство' },
+  { value: 'art', label: 'Искусство' },
   { value: 'writing', label: 'Писательство' },
   { value: 'fear', label: 'Страх' },
   { value: 'nature', label: 'Природа' },
