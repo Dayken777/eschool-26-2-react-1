@@ -1,75 +1,56 @@
-# React + TypeScript + Vite
+# Домашнее задание по React — часть 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный проект по теме «Компоненты, стейт, списки, рефы и сайд-эффекты».
 
-Currently, two official plugins are available:
+## Стек
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React 19, TypeScript, Vite, CSS Modules, Axios, Lucide React, ESLint.
 
-## React Compiler
+## Возможности
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Приветствие со случайным именем и его изменением.
+- Информационные карточки вымышленных мест.
+- Заказ книг: количество, формат, обложка, доставка и подарок.
+- Контролируемый и неконтролируемый поиск по карточкам.
+- Секундомер со стартом, остановкой, сбросом и перемоткой.
+- Цитата дня, случайная цитата и выбор категории через API Ninjas.
 
-## Expanding the ESLint configuration
+## Запуск
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Потребуются Node.js и npm.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. Установите зависимости:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+   ```bash
+   npm install
+   ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Создайте файл `.env` в корне проекта на основе примера:
 
-```
+   ```bash
+   cp .env.example .env
+   ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+3. Получите API-ключ на https://api-ninjas.com и укажите его в `.env`:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+   ```env
+   API_NINJAS_KEY=ваш_ключ
+   ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+4. Запустите проект:
 
-```
+   ```bash
+   npm run dev
+   ```
+
+5. Откройте адрес, который Vite выведет в терминале.
+
+## Структура
+
+- `src/components` — самостоятельные блоки страницы.
+- `src/components/ui` — переиспользуемые UI-компоненты.
+- `components` внутри блока — его дочерние компоненты.
+- `model` внутри блока — типы, данные, константы и функции.
+- `api` и `hooks` внутри `Quotes` — запросы и управление их состоянием.
+- `src/assets/styles` — reset, базовые и глобальные стили.
+- `src/utils` — общие функции.
