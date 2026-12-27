@@ -66,7 +66,9 @@ export default function BookOrder() {
     booksCount === 0 || (delivery.type === 'courier' ? !delivery.address?.trim() : !delivery.point);
 
   const order = {
-    books: books.filter((book) => book.qty > 0),
+    books: books
+      .filter((book) => book.qty > 0)
+      .map(({ cover, ...book }) => (book.type === 'paper' ? { ...book, cover } : book)),
     delivery:
       delivery.type === 'courier'
         ? {
