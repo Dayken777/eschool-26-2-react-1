@@ -82,7 +82,7 @@ export default function BookOrder() {
             pointLabel: addresses.find((address) => address.value === delivery.point)?.label,
           },
     isGift,
-    giftNote,
+    ...(isGift ? { giftNote } : {}),
     booksCount: booksCount,
     total: total,
   };
