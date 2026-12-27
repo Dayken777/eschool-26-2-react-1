@@ -1,0 +1,49 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px 20px 16px;
+  border-radius: 16px;
+  background-color: var(--card-background);
+  color: var(--color-on-primary);
+
+  &:hover {
+      transform: scale(103%);
+  }
+}
+
+.visual {
+  display: grid;
+  place-items: center;
+  min-height: 100px;
+  margin-bottom: 24px;
+  font-size: 56px;
+}
+
+.icon {
+    margin-bottom: 5px;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 78px;
+  margin-top: auto;
+  padding-top: 32px;
+}

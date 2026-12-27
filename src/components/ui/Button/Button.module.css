@@ -1,0 +1,33 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button > svg {
+  flex-shrink: 0;
+}
+
+.button:where(:hover:not(:disabled)) {
+  background-color: var(--color-primary-hover);
+}
+
+.button:where(:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.button:where(:disabled) {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
