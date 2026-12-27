@@ -1,0 +1,47 @@
+.card {
+  position: relative;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 40px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+}
+
+.icon {
+  flex-shrink: 0;
+  color: var(--color-primary);
+  transform: rotate(180deg);
+}
+
+.figure {
+  margin: 0;
+}
+
+.text {
+  margin: 0;
+  max-width: 900px;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.author {
+  margin-top: 20px;
+  color: var(--color-text-muted);
+  font-size: 18px;
+}

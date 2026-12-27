@@ -1,0 +1,39 @@
+.counter {
+  display: flex;
+  align-items: center;
+
+  background-color: var(--color-background-deep);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.counter button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 0;
+  border-radius: 6px;
+}
+
+.counter button:hover:not(:disabled) {
+  background-color: var(--color-border);
+}
+
+.counter button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quantity {
+  min-width: 44px;
+  padding-inline: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}

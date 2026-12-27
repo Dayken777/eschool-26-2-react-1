@@ -1,0 +1,26 @@
+import type { Category } from './types';
+
+export const categories: Category[] = [
+  { value: 'all', label: 'Любая' },
+  { value: 'wisdom', label: 'Мудрость' },
+  { value: 'philosophy', label: 'Философия' },
+  { value: 'life', label: 'Жизнь' },
+  { value: 'truth', label: 'Истина' },
+  { value: 'inspirational', label: 'Вдохновение' },
+  { value: 'relationships', label: 'Отношения' },
+  { value: 'love', label: 'Любовь' },
+  { value: 'faith', label: 'Вера' },
+  { value: 'humor', label: 'Юмор' },
+  { value: 'success', label: 'Успех' },
+  { value: 'courage', label: 'Смелость' },
+  { value: 'happiness', label: 'Счастье' },
+  { value: 'art', label: 'Искусство' },
+  { value: 'writing', label: 'Писательство' },
+  { value: 'fear', label: 'Страх' },
+  { value: 'nature', label: 'Природа' },
+  { value: 'time', label: 'Время' },
+  { value: 'freedom', label: 'Свобода' },
+  { value: 'death', label: 'Смерть' },
+  { value: 'leadership', label: 'Лидерство' },
+  { value: 'hope', label: 'Надежда' },
+];

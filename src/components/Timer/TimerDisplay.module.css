@@ -1,0 +1,9 @@
+.time {
+  margin: 0;
+  font-size: clamp(64px, 12vw, 104px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
